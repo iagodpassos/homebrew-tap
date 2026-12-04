@@ -1,11 +1,11 @@
 cask "libremerge" do
   os macos: "dmg", linux: "AppImage"
 
-  version "1.6.0"
-  sha256 arm:          "5de0408f9dac54fdfa6b69f6fc940fbd82ca2cddd62f695f8c2f42c0190ba24f",
-         intel:        "5de0408f9dac54fdfa6b69f6fc940fbd82ca2cddd62f695f8c2f42c0190ba24f",
-         arm64_linux:  "e28d433dac53313c1cd3f246d2ce3be898427186ec343ac1cfcb38fff9e1984c",
-         x86_64_linux: "899ab271aa1ca52743b35110aac35644935488686e6af5d18f976b2ab8f38a4d"
+  version "1.7.0"
+  sha256 arm:          "c10e1e825c8bf60ba1dacbb9e66b98ba0bbf59c134915351b84099f79c4b670c",
+         intel:        "c10e1e825c8bf60ba1dacbb9e66b98ba0bbf59c134915351b84099f79c4b670c",
+         arm64_linux:  "7541cbfce51a9d7efa546a95af0b5b1e81c1a0daa4821a3ff5ecb12dea3f3b64",
+         x86_64_linux: "fde85300e084629be875a566ed891e9630a3621771cdf7c4141747783d173809"
 
   on_macos do
     depends_on macos: :sonoma
