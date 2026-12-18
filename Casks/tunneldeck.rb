@@ -1,6 +1,6 @@
 cask "tunneldeck" do
-  version "0.1.0"
-  sha256 "548979f4115785ca8517018f3fa0eba4923806a3afe58f2d265977bfd46f1445"
+  version "0.1.1"
+  sha256 "d9a149e2b82541af9d6d9e94066b4f6503e29beb1d6e52f002675336c7bbd44f"
 
   url "https://github.com/iagodpassos/TunnelDeck/releases/download/v#{version}/TunnelDeck-#{version}.dmg"
   name "TunnelDeck"
