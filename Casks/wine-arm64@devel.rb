@@ -1,6 +1,6 @@
 cask "wine-arm64@devel" do
-  version "12.0-rc2"
-  sha256 "c31340e9dcfd11e8d1623d18f8f04930976679699b702c146ccc9ee54d1925ee"
+  version "12.0-rc3"
+  sha256 "621c1dae0f67083f571506dffc5287a8cbed734f88f6b1199b0d7c2c3414cb0c"
 
   url "https://github.com/iagodpassos/wine-macos-arm64/releases/download/v#{version}/wine-devel-#{version}-macos-arm64.tar.xz"
   name "Wine ARM64 (devel)"
