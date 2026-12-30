@@ -1,6 +1,6 @@
 cask "tunneldeck" do
-  version "0.3.0"
-  sha256 "32d9f66388e141c72322e0fc453ba2c2f0de28706adcc1245feab396d6a9d5b5"
+  version "0.4.0"
+  sha256 "a130e568ef489724a8be043d9c1700ea887f977a8a27658d3786511ff9d5a23b"
 
   url "https://github.com/iagodpassos/TunnelDeck/releases/download/v#{version}/TunnelDeck-#{version}.dmg"
   name "TunnelDeck"
@@ -46,7 +46,7 @@ cask "tunneldeck" do
     asks for an administrator's password.
 
     The VPN clients come from Homebrew, for instance:
-      brew install openvpn openfortivpn openconnect strongswan
+      brew install openvpn openconnect strongswan
 
     `brew uninstall` leaves the service and its tunnels running. To remove the
     service and keep your connections, first run:
